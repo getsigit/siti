@@ -1,15 +1,15 @@
 Siti AI
-Copyright 2026 PT Sigit Mitra Bangun
+Copyright 2026 Seto Elkahfi
 
 This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
 The "Siti AI" name and the Siti logos and app icons are trademarks of
-PT Sigit Mitra Bangun and are NOT licensed under Apache-2.0. See TRADEMARK.md for the
+Seto Elkahfi and are NOT licensed under Apache-2.0. See TRADEMARK.md for the
 brand-use policy.
 
 Siti AI apps is published by Splitfire AB, a Swedish company.
 
-Siti AI runs on Onde, an on-device inference engine by Splitfire AB, published
+Siti AI runs on Onde, an on-device inference engine owned by Seto Elkahfi and distributed by Splitfire AB, published
 separately under MIT OR Apache-2.0:
     https://github.com/ondeinference/onde
     https://crates.io/crates/onde
