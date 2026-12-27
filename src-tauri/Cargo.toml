@@ -2,7 +2,7 @@
 name = "sitiai"
 version = "1.0.0"
 description = "Siti AI — private, on-device personal assistant."
-authors = ["PT Sigit Mitra Bangun <support@getsiti.5mb.app>"]
+authors = ["Seto Elkahfi <support@getsiti.5mb.app>"]
 edition = "2021"
 license = "Apache-2.0"
 repository = "https://github.com/getsigit/siti"

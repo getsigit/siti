@@ -139,8 +139,8 @@ its open-source and commercial licensing options open. Start with issues labeled
 
 ## Sponsor
 
-Siti is built by [PT Sigit Mitra Bangun](https://sigit.si) and published
-by Splitfire AB, which also builds the underlying Onde engine. On-device AI
+Siti is owned by [Seto Elkahfi](https://sigit.si) and published
+by Splitfire AB, which also distributes the underlying Onde Inference engine. On-device AI
 that keeps user data private is worth funding — if you agree,
 [**sponsor us on GitHub**](https://github.com/sponsors/ondeinference). Sponsorship
 funds the engine, the SDKs, and this app.
@@ -154,5 +154,5 @@ issue for security reports.
 ## License
 
 Code is licensed under [Apache-2.0](LICENSE). The "Siti AI" name, logos, and app
-icons are trademarks of PT Sigit Mitra Bangun and are **not** covered by the code license —
+icons are trademarks of Seto Elkahfi and are **not** covered by the code license —
 see [TRADEMARK.md](TRADEMARK.md).
